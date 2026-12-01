@@ -211,6 +211,34 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
         <a class="btn btn-ghost" href="https://github.com/turntuptechnologies-ai/attack-tactics-tour" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </li>
+    <li class="project-card">
+      <div class="project-card-head">
+        <span class="project-emoji">🎯</span>
+        <div>
+          <h3>strike-x（STRIKE X）</h3>
+          <p class="project-tagline" data-i18n="ja">ダークパターン広告の「本物の×」だけを撃ち抜く、広告迎撃シューティング</p>
+          <p class="project-tagline" data-i18n="en" lang="en">An ad-intercepting shooter where you hit only the real ✕ on dark-pattern ads</p>
+        </div>
+      </div>
+      <p class="project-desc" data-i18n="ja">
+        目立つ「閉じる」ボタンほど罠。次々に出てくる広告の中から本物の×だけを見きわめて撃ち抜く、ブラウザで遊べるシューティングゲームです。偽ボタンや広告本体を撃つと広告が分裂して、画面を埋めていきます。
+      </p>
+      <p class="project-desc" data-i18n="en" lang="en">
+        The more a "close" button stands out, the more likely it's a trap. A browser shooter where you pick out and hit only the real ✕ among the ads that keep popping up. Hit a fake button or the ad itself and the ads split, filling up your screen.
+      </p>
+      <div class="project-tags">
+        <span class="tag">TypeScript</span>
+        <span class="tag">React</span>
+        <span class="tag">Canvas</span>
+        <span class="tag" data-i18n="ja">ゲーム</span>
+        <span class="tag" data-i18n="en" lang="en">Game</span>
+      </div>
+      <div class="project-links">
+        <a class="btn btn-main" href="https://turntuptechnologies-ai.github.io/strike-x/" target="_blank" rel="noopener noreferrer"><span data-i18n="ja">あそんでみる →</span><span data-i18n="en" lang="en">Play now →</span></a>
+        <a class="btn btn-ghost" href="{{ '/projects/strike-x/' | relative_url }}"><span data-i18n="ja">くわしく見る</span><span data-i18n="en" lang="en">Learn more</span></a>
+        <a class="btn btn-ghost" href="https://github.com/turntuptechnologies-ai/strike-x" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </li>
   </ul>
 </section>
 
