@@ -5,7 +5,7 @@ description: ブラウザだけで Linux の基本コマンドを練習できる
 permalink: /projects/terminarai/
 ---
 
-<p class="page-back"><a href="{{ '/' | relative_url }}"><span data-i18n="ja">← ホームへもどる</span><span data-i18n="en" lang="en">← Back to home</span></a></p>
+<p class="page-back"><a class="icon-back" href="{{ '/' | relative_url }}"><span data-i18n="ja">ホームへもどる</span><span data-i18n="en" lang="en">Back to home</span></a></p>
 
 <section class="hero project-hero">
   <p class="hero-eyebrow">✦ Project ✦</p>
@@ -111,7 +111,7 @@ permalink: /projects/terminarai/
     🚀 The site is ready to try in your browser right now. See a command you're curious about? Go ahead and type it.
   </p>
   <div class="project-links project-links-center">
-    <a class="btn btn-main" href="https://turntuptechnologies-ai.github.io/terminarai/" target="_blank" rel="noopener noreferrer"><span data-i18n="ja">サイトをひらく →</span><span data-i18n="en" lang="en">Open the site →</span></a>
+    <a class="btn btn-main icon-ext" href="https://turntuptechnologies-ai.github.io/terminarai/" target="_blank" rel="noopener noreferrer"><span data-i18n="ja">サイトをひらく</span><span data-i18n="en" lang="en">Open the site</span></a>
     <a class="btn btn-ghost" href="https://github.com/turntuptechnologies-ai/terminarai" target="_blank" rel="noopener noreferrer">GitHub</a>
   </div>
 </section>

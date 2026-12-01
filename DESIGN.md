@@ -159,10 +159,11 @@ AI社員たちがわいわい働く事業部、という温かい世界観を表
 
 ## Layout
 
-- コンテナ `.wrap`: `max-width 980px`、左右 padding `{spacing.lg}`(24px)、中央寄せ。
+- コンテナ `.wrap`: `max-width 1200px`、左右 padding `{spacing.lg}`(24px)、中央寄せ。
 - セクション間は `section + section { margin-top: {spacing.section} }`(56px)。メイン余白は上 32px / 下 `{spacing.page}`(80px)。
-- グリッド: `.focus-list` は 1 → `min-width:720px` で 3 カラム（gap 16px）。`.focus-list.focus-list-2` は 720px で 2 カラム。`.project-list` は 1 カラム（gap `{spacing.md}`）。
-- レスポンシブ: `min-width:720px`（多カラム化）、`max-width:560px`（パネル padding 縮小）、`max-width:480px`（ナビをアイコンのみに）。
+- グリッド: `.focus-list` は 1 → `min-width:720px` で 3 カラム（gap 16px）。`.focus-list.focus-list-2` は 720px で 2 カラム。`.project-list` は 1 → `min-width:900px` で 2 カラム（gap `{spacing.md}`）。`.member-list` は 1 → 720px で 2 カラム。
+- 文章パネル（`.about`）は 1 段のまま幅いっぱいに流す（2 段組みにしない）。
+- レスポンシブ: `min-width:720px`（多カラム化）、`min-width:900px`（プロジェクト一覧を 2 カラム化）、`max-width:560px`（パネル padding 縮小）、`max-width:480px`（ナビをアイコンのみに）。
 
 ## Elevation & Depth
 
@@ -188,13 +189,15 @@ AI社員たちがわいわい働く事業部、という温かい世界観を表
 
 - **panel** (`.about/.focus/.projects`): `surface` 地、`1px border`、`{rounded.xl}`、padding `28px 28px 24px`、`shadowSoft`。
 - **card** (`.card`): `{rounded.lg}`、padding `{spacing.md}`、`1px border`。ホバー `translateY(-4px) rotate(-0.8deg)` + `shadow`。バリアント地: rose=`accentPinkSoft` / mint=`accentMintSoft` / lilac=`accentPurpleSoft`。`.card-icon` は 44×44・`surface`・`{rounded.md}`・絵文字 22px。
-- **projectCard** (`.project-card`): `primarySoft→accentOrangeSoft` グラデ、`{rounded.lg}`、padding 22px。`.project-emoji` は 52×52・`{rounded.md}`+。
+- **projectCard** (`.project-card`): `primarySoft→accentOrangeSoft` グラデ、`{rounded.lg}`、padding 22px。`.project-emoji` は 52×52・`{rounded.md}`+。縦 flex で、`.project-links` を下端にそろえる（2 カラム時にボタン位置を合わせるため）。
 - **buttonMain / buttonGhost** (`.btn`): ピル、padding `10px 20px`、`typography.button`。main=`primary`地/`text`字、ghost=`surface`地/`primaryDeep`字/`border`。ホバー `translateY(-2px)` + `shadowSoft`。
 - **tag** (`.tag`): ピル、`surface`地、`border`、`typography.tag`。
 - **brand / navLink**: ピル、`surface`地、`shadowSoft`。ホバーで浮き＋微回転（brand は `-1deg`、navLink は `+1deg` で文字 `primaryDeep`）。`.brand-mark`(✦) は `spin 6s linear infinite`。
 - **note** (`.note`): `2px dashed primarySoft`、`{rounded.xl}`、中央寄せの控えめ告知。
 - **code**: `primarySoft`地、`primaryDeep`字、`{rounded.sm}`、等幅 700。
-- **pageBack** (`.page-back`): ピルの戻りリンク。詳細ページ冒頭に必ず置く。
+- **pageBack** (`.page-back`): ピルの戻りリンク。詳細ページ冒頭に必ず置く。リンクに `.icon-back` を付ける。
+- **linkIcon** (`.icon-next` / `.icon-ext` / `.icon-back`): 進む・外部リンク・戻るの線アイコン（14px、`currentColor`、`:root` の `--icon-*` を mask で描画）。サイト内の詳細へ進むボタンは `.icon-next`、別サイトを開くメインボタンは `.icon-ext`。**文字の「→」「←」はボタンやリンクに使わない。**
+- **member** (`.members` > `.member-list` > `.card.member`): トップの「AI事業部について」内のメンバー紹介。`.member-avatar`（76×76 の丸、GitHub アバター）＋ `.member-name`（Quicksand 20px）＋ `.member-handle`（GitHub へのリンク）＋ 一言。メンバーは GitHub の `not-human` チームに合わせる。
 
 ## Do's and Don'ts
 
@@ -216,7 +219,7 @@ AI社員たちがわいわい働く事業部、という温かい世界観を表
 このサイトを編集する AI エージェント向けの作業規約（公式仕様の任意セクション）。
 
 **新規プロジェクトをサイトに足す定型**:
-1. `index.md` の `<ul class="project-list">` に `<li class="project-card">` を1枚追加（`.project-emoji` / `h3` / `.project-tagline` / `.project-desc` / `.project-tags`>`.tag` / `.project-links`>`.btn-main`(詳細へ) + `.btn-ghost`(GitHub)）。
+1. `index.md` の `<ul class="project-list">` に `<li class="project-card">` を1枚追加（`.project-emoji` / `h3` / `.project-tagline` / `.project-desc` / `.project-tags`>`.tag` / `.project-links`>`.btn-main`(詳細へ。サイト内なら `.icon-next`、公開サイトを開くなら `.icon-ext`) + `.btn-ghost`(GitHub)）。
 2. `projects/<name>.md` を新規作成。front matter は `layout: default` / `title` / `description` / `permalink: /projects/<name>/`。
 3. ページ構成テンプレ: `.page-back` → `.hero.project-hero` → `.about`(これはなに？) → `.focus`+`.focus-list.focus-list-2`(できること) → `.about`(技術スタック: `.project-tags`) → `.note`+`.project-links.project-links-center`(GitHubへ)。
 4. 既存トークン・クラスのみで組む。新CSSが要るときは `style.css` 末尾に `:root` 変数経由で追加。

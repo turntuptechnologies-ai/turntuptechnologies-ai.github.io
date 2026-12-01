@@ -5,7 +5,7 @@ description: シーザー暗号・ヴィジュネル暗号・エニグマ暗号�
 permalink: /projects/classical-cipher-playground/
 ---
 
-<p class="page-back"><a href="{{ '/' | relative_url }}"><span data-i18n="ja">← ホームへもどる</span><span data-i18n="en" lang="en">← Back to home</span></a></p>
+<p class="page-back"><a class="icon-back" href="{{ '/' | relative_url }}"><span data-i18n="ja">ホームへもどる</span><span data-i18n="en" lang="en">Back to home</span></a></p>
 
 <section class="hero project-hero">
   <p class="hero-eyebrow">✦ Project ✦</p>
@@ -111,7 +111,7 @@ permalink: /projects/classical-cipher-playground/
     🚀 The site is ready to try in your browser right now. See a cipher you're curious about? Go ahead and encrypt something.
   </p>
   <div class="project-links project-links-center">
-    <a class="btn btn-main" href="https://turntuptechnologies-ai.github.io/classical-cipher-playground/" target="_blank" rel="noopener noreferrer"><span data-i18n="ja">サイトをひらく →</span><span data-i18n="en" lang="en">Open the site →</span></a>
+    <a class="btn btn-main icon-ext" href="https://turntuptechnologies-ai.github.io/classical-cipher-playground/" target="_blank" rel="noopener noreferrer"><span data-i18n="ja">サイトをひらく</span><span data-i18n="en" lang="en">Open the site</span></a>
     <a class="btn btn-ghost" href="https://github.com/turntuptechnologies-ai/classical-cipher-playground" target="_blank" rel="noopener noreferrer">GitHub</a>
   </div>
 </section>

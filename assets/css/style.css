@@ -18,7 +18,10 @@
   --shadow: 0 10px 30px rgba(245, 184, 0, 0.22);
   --shadow-soft: 0 6px 18px rgba(168, 132, 38, 0.12);
   --radius: 22px;
-  --max: 980px;
+  --max: 1200px;
+  --icon-next: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M6 3l5 5-5 5' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  --icon-back: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M10 3L5 8l5 5' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  --icon-ext: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M9.5 3H13v3.5M13 3L7.5 8.5M11 9.5V12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h2.5' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
 }
 
 * { box-sizing: border-box; }
@@ -352,6 +355,14 @@ code {
   border-radius: 18px;
   padding: 22px;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+/* 2列に並んだとき、説明文の長さが違ってもボタンの位置をそろえる */
+.project-card .project-links { margin-top: auto; }
+@media (min-width: 900px) {
+  .project-list { grid-template-columns: 1fr 1fr; }
 }
 .project-card:hover {
   transform: translateY(-4px) rotate(-0.5deg);
@@ -433,6 +444,63 @@ code {
   color: var(--main-deep);
   border-color: var(--border);
 }
+
+/* 進む・戻る・外部リンクの線アイコン（文字の矢印は使わない） */
+.icon-next::after,
+.icon-ext::after,
+.icon-back::before {
+  content: "";
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  background: currentColor;
+  -webkit-mask: var(--icon) center / contain no-repeat;
+  mask: var(--icon) center / contain no-repeat;
+}
+.icon-next::after { --icon: var(--icon-next); }
+.icon-ext::after { --icon: var(--icon-ext); }
+.icon-back::before { --icon: var(--icon-back); }
+
+/* Members（トップの「AI事業部について」内） */
+.members { margin-top: 20px; }
+.members-title { margin: 0 0 12px; }
+.member-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 16px;
+}
+@media (min-width: 720px) {
+  .member-list { grid-template-columns: 1fr 1fr; }
+}
+.member {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.member > div { min-width: 0; }
+.member-avatar {
+  width: 76px; height: 76px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  background: var(--bg-2);
+  border: 3px solid var(--bg-2);
+  box-shadow: var(--shadow-soft);
+}
+.member-name {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 10px;
+  margin: 0 0 4px;
+  font-family: "Quicksand", "Zen Maru Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+.member-handle { font-size: 13px; }
 
 /* Project detail page */
 .page-back { margin: 8px 0 24px; }

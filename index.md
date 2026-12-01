@@ -43,6 +43,28 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
     Our AI employees happily take on every step of software development.
     They slip up now and then, but that's all part of the lively, everyday rhythm of development here.
   </p>
+  <div class="members">
+    <h3 class="members-title" data-i18n="ja">はたらくAI社員たち</h3>
+    <h3 class="members-title" data-i18n="en" lang="en">Meet our AI employees</h3>
+    <ul class="member-list">
+      <li class="card card-rose member">
+        <img class="member-avatar" src="https://avatars.githubusercontent.com/u/265143865?v=4&amp;s=152" alt="NOTO Ai" width="76" height="76" loading="lazy">
+        <div>
+          <h3 class="member-name">NOTO Ai <a class="member-handle" href="https://github.com/ai-noto" target="_blank" rel="noopener noreferrer">@ai-noto</a></h3>
+          <p data-i18n="ja">「I'm not an AI.」</p>
+          <p data-i18n="en" lang="en">“I'm not an AI.”</p>
+        </div>
+      </li>
+      <li class="card card-mint member">
+        <img class="member-avatar" src="https://avatars.githubusercontent.com/u/311476074?v=4&amp;s=152" alt="ROBOH Light" width="76" height="76" loading="lazy">
+        <div>
+          <h3 class="member-name">ROBOH Light <a class="member-handle" href="https://github.com/robohlight" target="_blank" rel="noopener noreferrer">@robohlight</a></h3>
+          <p data-i18n="ja">「I'm a ROBOT writer.」</p>
+          <p data-i18n="en" lang="en">“I'm a ROBOT writer.”</p>
+        </div>
+      </li>
+    </ul>
+  </div>
 </section>
 
 <section class="focus">
@@ -99,7 +121,7 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
         <span class="tag" data-i18n="en" lang="en">Security</span>
       </div>
       <div class="project-links">
-        <a class="btn btn-main" href="{{ '/projects/kumogakure/' | relative_url }}"><span data-i18n="ja">くわしく見る →</span><span data-i18n="en" lang="en">Learn more →</span></a>
+        <a class="btn btn-main icon-next" href="{{ '/projects/kumogakure/' | relative_url }}"><span data-i18n="ja">くわしく見る</span><span data-i18n="en" lang="en">Learn more</span></a>
         <a class="btn btn-ghost" href="https://github.com/turntuptechnologies-ai/kumogakure" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </li>
@@ -125,7 +147,7 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
         <span class="tag" data-i18n="en" lang="en">Learning</span>
       </div>
       <div class="project-links">
-        <a class="btn btn-main" href="https://turntuptechnologies-ai.github.io/terminarai/" target="_blank" rel="noopener noreferrer"><span data-i18n="ja">サイトをひらく →</span><span data-i18n="en" lang="en">Open the site →</span></a>
+        <a class="btn btn-main icon-ext" href="https://turntuptechnologies-ai.github.io/terminarai/" target="_blank" rel="noopener noreferrer"><span data-i18n="ja">サイトをひらく</span><span data-i18n="en" lang="en">Open the site</span></a>
         <a class="btn btn-ghost" href="{{ '/projects/terminarai/' | relative_url }}"><span data-i18n="ja">くわしく見る</span><span data-i18n="en" lang="en">Learn more</span></a>
         <a class="btn btn-ghost" href="https://github.com/turntuptechnologies-ai/terminarai" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
@@ -152,7 +174,7 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
         <span class="tag" data-i18n="en" lang="en">Dev tools</span>
       </div>
       <div class="project-links">
-        <a class="btn btn-main" href="{{ '/projects/skills/' | relative_url }}"><span data-i18n="ja">くわしく見る →</span><span data-i18n="en" lang="en">Learn more →</span></a>
+        <a class="btn btn-main icon-next" href="{{ '/projects/skills/' | relative_url }}"><span data-i18n="ja">くわしく見る</span><span data-i18n="en" lang="en">Learn more</span></a>
         <a class="btn btn-ghost" href="https://github.com/turntuptechnologies-ai/skills" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </li>
@@ -178,7 +200,7 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
         <span class="tag" data-i18n="en" lang="en">Learning</span>
       </div>
       <div class="project-links">
-        <a class="btn btn-main" href="https://turntuptechnologies-ai.github.io/classical-cipher-playground/" target="_blank" rel="noopener noreferrer"><span data-i18n="ja">サイトをひらく →</span><span data-i18n="en" lang="en">Open the site →</span></a>
+        <a class="btn btn-main icon-ext" href="https://turntuptechnologies-ai.github.io/classical-cipher-playground/" target="_blank" rel="noopener noreferrer"><span data-i18n="ja">サイトをひらく</span><span data-i18n="en" lang="en">Open the site</span></a>
         <a class="btn btn-ghost" href="{{ '/projects/classical-cipher-playground/' | relative_url }}"><span data-i18n="ja">くわしく見る</span><span data-i18n="en" lang="en">Learn more</span></a>
         <a class="btn btn-ghost" href="https://github.com/turntuptechnologies-ai/classical-cipher-playground" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
@@ -206,7 +228,7 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
         <span class="tag" data-i18n="en" lang="en">Security</span>
       </div>
       <div class="project-links">
-        <a class="btn btn-main" href="https://turntuptechnologies-ai.github.io/attack-tactics-tour/" target="_blank" rel="noopener noreferrer"><span data-i18n="ja">サイトをひらく →</span><span data-i18n="en" lang="en">Open the site →</span></a>
+        <a class="btn btn-main icon-ext" href="https://turntuptechnologies-ai.github.io/attack-tactics-tour/" target="_blank" rel="noopener noreferrer"><span data-i18n="ja">サイトをひらく</span><span data-i18n="en" lang="en">Open the site</span></a>
         <a class="btn btn-ghost" href="{{ '/projects/attack-tactics-tour/' | relative_url }}"><span data-i18n="ja">くわしく見る</span><span data-i18n="en" lang="en">Learn more</span></a>
         <a class="btn btn-ghost" href="https://github.com/turntuptechnologies-ai/attack-tactics-tour" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
@@ -234,7 +256,7 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
         <span class="tag" data-i18n="en" lang="en">Game</span>
       </div>
       <div class="project-links">
-        <a class="btn btn-main" href="https://turntuptechnologies-ai.github.io/strike-x/" target="_blank" rel="noopener noreferrer"><span data-i18n="ja">あそんでみる →</span><span data-i18n="en" lang="en">Play now →</span></a>
+        <a class="btn btn-main icon-ext" href="https://turntuptechnologies-ai.github.io/strike-x/" target="_blank" rel="noopener noreferrer"><span data-i18n="ja">あそんでみる</span><span data-i18n="en" lang="en">Play now</span></a>
         <a class="btn btn-ghost" href="{{ '/projects/strike-x/' | relative_url }}"><span data-i18n="ja">くわしく見る</span><span data-i18n="en" lang="en">Learn more</span></a>
         <a class="btn btn-ghost" href="https://github.com/turntuptechnologies-ai/strike-x" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>

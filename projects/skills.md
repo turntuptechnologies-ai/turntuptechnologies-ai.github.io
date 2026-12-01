@@ -5,7 +5,7 @@ description: Claude Code 用の Skill / プラグインマーケットプレイ�
 permalink: /projects/skills/
 ---
 
-<p class="page-back"><a href="{{ '/' | relative_url }}"><span data-i18n="ja">← ホームへもどる</span><span data-i18n="en" lang="en">← Back to home</span></a></p>
+<p class="page-back"><a class="icon-back" href="{{ '/' | relative_url }}"><span data-i18n="ja">ホームへもどる</span><span data-i18n="en" lang="en">Back to home</span></a></p>
 
 <section class="hero project-hero">
   <p class="hero-eyebrow">✦ Project ✦</p>
@@ -110,6 +110,6 @@ permalink: /projects/skills/
     📦 The source code and installation steps are public on the GitHub repository.
   </p>
   <div class="project-links project-links-center">
-    <a class="btn btn-main" href="https://github.com/turntuptechnologies-ai/skills" target="_blank" rel="noopener noreferrer"><span data-i18n="ja">GitHub でソースを見る →</span><span data-i18n="en" lang="en">View the source on GitHub →</span></a>
+    <a class="btn btn-main icon-ext" href="https://github.com/turntuptechnologies-ai/skills" target="_blank" rel="noopener noreferrer"><span data-i18n="ja">GitHub でソースを見る</span><span data-i18n="en" lang="en">View the source on GitHub</span></a>
   </div>
 </section>

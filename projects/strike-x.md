@@ -5,7 +5,7 @@ description: ダークパターン広告の「本物の×」だけを撃ち抜�
 permalink: /projects/strike-x/
 ---
 
-<p class="page-back"><a href="{{ '/' | relative_url }}"><span data-i18n="ja">← ホームへもどる</span><span data-i18n="en" lang="en">← Back to home</span></a></p>
+<p class="page-back"><a class="icon-back" href="{{ '/' | relative_url }}"><span data-i18n="ja">ホームへもどる</span><span data-i18n="en" lang="en">Back to home</span></a></p>
 
 <section class="hero project-hero">
   <p class="hero-eyebrow">✦ Project ✦</p>
@@ -111,7 +111,7 @@ permalink: /projects/strike-x/
     🚀 It's ready to play in your browser right now. Don't fall for the flashy buttons — go find the real ✕.
   </p>
   <div class="project-links project-links-center">
-    <a class="btn btn-main" href="https://turntuptechnologies-ai.github.io/strike-x/" target="_blank" rel="noopener noreferrer"><span data-i18n="ja">あそんでみる →</span><span data-i18n="en" lang="en">Play now →</span></a>
+    <a class="btn btn-main icon-ext" href="https://turntuptechnologies-ai.github.io/strike-x/" target="_blank" rel="noopener noreferrer"><span data-i18n="ja">あそんでみる</span><span data-i18n="en" lang="en">Play now</span></a>
     <a class="btn btn-ghost" href="https://github.com/turntuptechnologies-ai/strike-x" target="_blank" rel="noopener noreferrer">GitHub</a>
   </div>
 </section>
