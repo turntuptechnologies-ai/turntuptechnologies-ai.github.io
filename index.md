@@ -261,6 +261,33 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
         <a class="btn btn-ghost" href="https://github.com/turntuptechnologies-ai/strike-x" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </li>
+    <li class="project-card">
+      <div class="project-card-head">
+        <span class="project-emoji">🗂️</span>
+        <div>
+          <h3>nayose-leak-ledger（個人情報漏洩名寄せシミュレーター）</h3>
+          <p class="project-tagline" data-i18n="ja">漏洩した個人情報を突き合わせると何が分かるかを、シミュレーションするサイト</p>
+          <p class="project-tagline" data-i18n="en" lang="en">A simulator of what leaked personal data reveals once the leaks are matched up</p>
+        </div>
+      </div>
+      <p class="project-desc" data-i18n="ja">
+        使っているサービスを選ぶと、それぞれの漏洩した情報を突き合わせたときに、あなたについて何がまとめて知られるかを表示します。成り立つ悪用の手口もあわせて確認できます。計算はすべてブラウザの中で行い、選んだ内容を外部に送りません。
+      </p>
+      <p class="project-desc" data-i18n="en" lang="en">
+        Pick the services you use, and it shows what becomes known about you as a whole when their leaked data is matched up, along with the kinds of abuse that become possible. Everything is computed in your browser, and nothing you select is sent anywhere.
+      </p>
+      <div class="project-tags">
+        <span class="tag">TypeScript</span>
+        <span class="tag">React</span>
+        <span class="tag" data-i18n="ja">セキュリティ</span>
+        <span class="tag" data-i18n="en" lang="en">Security</span>
+      </div>
+      <div class="project-links">
+        <a class="btn btn-main icon-ext" href="https://turntuptechnologies-ai.github.io/nayose-leak-ledger/" target="_blank" rel="noopener noreferrer"><span data-i18n="ja">サイトをひらく</span><span data-i18n="en" lang="en">Open the site</span></a>
+        <a class="btn btn-ghost" href="{{ '/projects/nayose-leak-ledger/' | relative_url }}"><span data-i18n="ja">くわしく見る</span><span data-i18n="en" lang="en">Learn more</span></a>
+        <a class="btn btn-ghost" href="https://github.com/turntuptechnologies-ai/nayose-leak-ledger" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </li>
   </ul>
 </section>
 
