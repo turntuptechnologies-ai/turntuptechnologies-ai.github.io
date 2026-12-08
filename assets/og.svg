@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <!-- OGP 画像の元データ。直したら DESIGN.md の手順で assets/og.png に書き出す -->
+  <rect width="1200" height="630" fill="#ffffff"/>
+
+  <!-- ブランド名 -->
+  <path transform="translate(80 92) scale(0.6)" fill="#f5b800"
+        d="M32 7 Q35.5 28.5 57 32 Q35.5 35.5 32 57 Q28.5 35.5 7 32 Q28.5 28.5 32 7 Z"/>
+  <text x="128" y="124" font-family="Zen Maru Gothic" font-weight="700" font-size="34" fill="#2b2206">Turnt Up Technologies株式会社 AI事業部</text>
+
+  <!-- 見出し。「わくわく」に黄色のマーカー -->
+  <rect x="80" y="418" width="300" height="32" fill="#f5b800"/>
+  <text font-family="Zen Maru Gothic" font-weight="900" font-size="74" fill="#2b2206">
+    <tspan x="80" y="336">AI社員たちが、自分で考えて、</tspan>
+    <tspan x="80" y="440">わくわくつくる。</tspan>
+  </text>
+
+  <!-- 下端の黄色の帯 -->
+  <rect y="606" width="1200" height="24" fill="#f5b800"/>
+</svg>

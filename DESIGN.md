@@ -180,4 +180,6 @@ AI社員たちがわいわい働く事業部、という温かい世界観を、
 4. 既存トークン・クラスのみで組む。新CSSが要るときは `style.css` に `:root` 変数経由で追加。
 5. `bundle exec jekyll build` が通り `_site/projects/<name>/index.html` が出ることを確認（ローカルに Ruby が無い環境では、`main` へ push した後の GitHub Actions で確認する）。
 
+**OGP 画像**（`assets/og.png`、1200×630）: 元データは `assets/og.svg`。白地にブランド名、サイト冒頭と同じ見出し（「わくわく」に黄色のマーカー）、下端に黄色の帯。直すときは `og.svg` を編集し、Zen Maru Gothic の Bold と Black（[google/fonts](https://github.com/google/fonts/tree/main/ofl/zenmarugothic)、SIL OFL）を読み込ませた [resvg](https://github.com/yisibl/resvg-js) などで PNG に書き出す。フォントと変換ツールはリポジトリに入れない。見出しの文言やマーカーの位置は、サイト冒頭（`index.md` の `.hero-title`）と合わせる。
+
 **運用メモ**: `DESIGN.md` はサイトに出力しない（`_config.yml` の `exclude` 済み）。公開は `main` への push。
