@@ -172,8 +172,8 @@ AI社員たちがわいわい働く事業部、という温かい世界観を、
 
 **新規プロジェクトをサイトに足す定型**:
 1. `index.md` の `<ul class="project-list">` の末尾に `<li class="project-row">` を1つ追加する。中身は次の3つ。
-   - `.project-name`: `h3`（リポジトリ名）＋ `.project-alt`（日本語名などの別名）。
-   - `.project-body`: `.project-desc`（日本語・英語）＋ `.project-tags` > `.tag`。
+   - `.project-name`: `h3`（リポジトリ名）＋ `.project-alt`（日本語名などの別名）＋ `p.project-kind`（カテゴリ。学習・ゲーム・セキュリティなど、日本語・英語）。
+   - `.project-body`: `.project-desc`（日本語・英語）＋ `.project-tags` > `.tag`（技術スタックだけ。カテゴリは混ぜない）。
    - `.project-links`: 公開サイトがあれば `.btn.btn-main.icon-ext`（サイトをひらく）、続けて `.text-link.icon-next`（くわしく見る）、`.text-link.icon-ext`（GitHub）。
 2. `projects/<name>.md` を新規作成。front matter は `layout: default` / `title` / `description` / `permalink: /projects/<name>/`。
 3. ページ構成テンプレ: `.page-back` → `.hero.project-hero`（`h1.hero-title` ＋ `.hero-alt` ＋ `.hero-lead` ＋ `.hero-actions`）→ `.about`（これはなに？。`.split` の左に本文、右の `.split-side` に技術スタックの `.project-tags`）→ `.focus` ＋ `.focus-list.focus-list-2`（できること。各 `li` は `h3` と `p` だけ）。既存の `projects/nayose-leak-ledger.md` を見本にする。

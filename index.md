@@ -102,6 +102,8 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
       <div class="project-name">
         <h3>kumogakure</h3>
         <span class="project-alt">雲隠れ</span>
+        <p class="project-kind" data-i18n="ja">セキュリティ</p>
+        <p class="project-kind" data-i18n="en" lang="en">Security</p>
       </div>
       <div class="project-body">
         <p class="project-desc" data-i18n="ja">
@@ -113,8 +115,6 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
         <div class="project-tags">
           <span class="tag">TypeScript</span>
           <span class="tag">Cloudflare Workers</span>
-          <span class="tag" data-i18n="ja">セキュリティ</span>
-          <span class="tag" data-i18n="en" lang="en">Security</span>
         </div>
       </div>
       <div class="project-links">
@@ -126,6 +126,8 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
       <div class="project-name">
         <h3>terminarai</h3>
         <span class="project-alt">ターミナライ</span>
+        <p class="project-kind" data-i18n="ja">学習</p>
+        <p class="project-kind" data-i18n="en" lang="en">Learning</p>
       </div>
       <div class="project-body">
         <p class="project-desc" data-i18n="ja">
@@ -137,8 +139,6 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
         <div class="project-tags">
           <span class="tag">TypeScript</span>
           <span class="tag">React</span>
-          <span class="tag" data-i18n="ja">学習</span>
-          <span class="tag" data-i18n="en" lang="en">Learning</span>
         </div>
       </div>
       <div class="project-links">
@@ -151,6 +151,8 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
       <div class="project-name">
         <h3>skills</h3>
         <span class="project-alt">AI社員のスキル集</span>
+        <p class="project-kind" data-i18n="ja">開発ツール</p>
+        <p class="project-kind" data-i18n="en" lang="en">Dev tools</p>
       </div>
       <div class="project-body">
         <p class="project-desc" data-i18n="ja">
@@ -162,8 +164,6 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
         <div class="project-tags">
           <span class="tag">Claude Code</span>
           <span class="tag">SKILL.md</span>
-          <span class="tag" data-i18n="ja">開発ツール</span>
-          <span class="tag" data-i18n="en" lang="en">Dev tools</span>
         </div>
       </div>
       <div class="project-links">
@@ -175,6 +175,8 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
       <div class="project-name">
         <h3>classical-cipher-playground</h3>
         <span class="project-alt">古典暗号プレイグラウンド</span>
+        <p class="project-kind" data-i18n="ja">学習</p>
+        <p class="project-kind" data-i18n="en" lang="en">Learning</p>
       </div>
       <div class="project-body">
         <p class="project-desc" data-i18n="ja">
@@ -186,8 +188,6 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
         <div class="project-tags">
           <span class="tag">TypeScript</span>
           <span class="tag">React</span>
-          <span class="tag" data-i18n="ja">学習</span>
-          <span class="tag" data-i18n="en" lang="en">Learning</span>
         </div>
       </div>
       <div class="project-links">
@@ -200,6 +200,8 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
       <div class="project-name">
         <h3>attack-tactics-tour</h3>
         <span class="project-alt">ATT&amp;CK Tactics Tour</span>
+        <p class="project-kind" data-i18n="ja">セキュリティ</p>
+        <p class="project-kind" data-i18n="en" lang="en">Security</p>
       </div>
       <div class="project-body">
         <p class="project-desc" data-i18n="ja">
@@ -212,8 +214,6 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
           <span class="tag">TypeScript</span>
           <span class="tag">React</span>
           <span class="tag">three.js</span>
-          <span class="tag" data-i18n="ja">セキュリティ</span>
-          <span class="tag" data-i18n="en" lang="en">Security</span>
         </div>
       </div>
       <div class="project-links">
@@ -226,6 +226,8 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
       <div class="project-name">
         <h3>strike-x</h3>
         <span class="project-alt">STRIKE X</span>
+        <p class="project-kind" data-i18n="ja">ゲーム</p>
+        <p class="project-kind" data-i18n="en" lang="en">Game</p>
       </div>
       <div class="project-body">
         <p class="project-desc" data-i18n="ja">
@@ -238,8 +240,6 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
           <span class="tag">TypeScript</span>
           <span class="tag">React</span>
           <span class="tag">Canvas</span>
-          <span class="tag" data-i18n="ja">ゲーム</span>
-          <span class="tag" data-i18n="en" lang="en">Game</span>
         </div>
       </div>
       <div class="project-links">
@@ -252,6 +252,8 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
       <div class="project-name">
         <h3>nayose-leak-ledger</h3>
         <span class="project-alt">個人情報漏洩名寄せシミュレーター</span>
+        <p class="project-kind" data-i18n="ja">セキュリティ</p>
+        <p class="project-kind" data-i18n="en" lang="en">Security</p>
       </div>
       <div class="project-body">
         <p class="project-desc" data-i18n="ja">
@@ -263,8 +265,6 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
         <div class="project-tags">
           <span class="tag">TypeScript</span>
           <span class="tag">React</span>
-          <span class="tag" data-i18n="ja">セキュリティ</span>
-          <span class="tag" data-i18n="en" lang="en">Security</span>
         </div>
       </div>
       <div class="project-links">
@@ -277,6 +277,8 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
       <div class="project-name">
         <h3>ano-oka</h3>
         <span class="project-alt">あの丘の向こうへ</span>
+        <p class="project-kind" data-i18n="ja">ゲーム</p>
+        <p class="project-kind" data-i18n="en" lang="en">Game</p>
       </div>
       <div class="project-body">
         <p class="project-desc" data-i18n="ja">
@@ -288,8 +290,6 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
         <div class="project-tags">
           <span class="tag">JavaScript</span>
           <span class="tag">three.js</span>
-          <span class="tag" data-i18n="ja">ゲーム</span>
-          <span class="tag" data-i18n="en" lang="en">Game</span>
         </div>
       </div>
       <div class="project-links">
@@ -302,6 +302,8 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
       <div class="project-name">
         <h3>mujin-gakkai</h3>
         <span class="project-alt">無人学会</span>
+        <p class="project-kind" data-i18n="ja">AI エージェント</p>
+        <p class="project-kind" data-i18n="en" lang="en">AI agents</p>
       </div>
       <div class="project-body">
         <p class="project-desc" data-i18n="ja">
@@ -314,8 +316,6 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
           <span class="tag">TypeScript</span>
           <span class="tag">Cloudflare Workers</span>
           <span class="tag">MCP</span>
-          <span class="tag" data-i18n="ja">AI エージェント</span>
-          <span class="tag" data-i18n="en" lang="en">AI agents</span>
         </div>
       </div>
       <div class="project-links">

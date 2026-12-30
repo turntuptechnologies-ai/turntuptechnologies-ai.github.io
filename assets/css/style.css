@@ -288,6 +288,11 @@ code {
   font-size: 13px;
   font-weight: 700;
 }
+/* カテゴリ（学習・ゲームなど）。技術スタックのタグとは分けて、名前の列に置く */
+.project-kind {
+  margin: 10px 0 0;
+  font-size: 13px;
+}
 .project-body { min-width: 0; }
 .project-desc {
   margin: 0 0 8px;
