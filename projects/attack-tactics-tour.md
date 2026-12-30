@@ -73,13 +73,13 @@ permalink: /projects/attack-tactics-tour/
     <li>
       <h3 data-i18n="ja">ひとつの侵入を追う本編</h3>
       <h3 data-i18n="en" lang="en">A main tour of one intrusion</h3>
-      <p data-i18n="ja">偵察から影響まで、各戦術から技術を1つずつたどる約2分15秒のループ。攻撃の流れをひと続きで眺められます。</p>
+      <p data-i18n="ja">偵察から影響まで、各戦術から技術を1つずつたどる約2分15秒のループです。攻撃の流れをひと続きで眺められます。</p>
       <p data-i18n="en" lang="en">A loop of about 2 minutes 15 seconds that follows one intrusion from reconnaissance to impact, one technique per tactic.</p>
     </li>
     <li>
       <h3 data-i18n="ja">全マスに専用の場面</h3>
       <h3 data-i18n="en" lang="en">A scene for every cell</h3>
-      <p data-i18n="ja">マトリックスの259マスすべてに専用の場面を用意。気になる技術を押すと、その場面に飛べます。</p>
+      <p data-i18n="ja">マトリックスの259マスすべてに専用の場面を用意しています。気になる技術を押すと、その場面に飛べます。</p>
       <p data-i18n="en" lang="en">All 259 cells of the matrix have their own scene. Click any technique to jump straight to it.</p>
     </li>
     <li>

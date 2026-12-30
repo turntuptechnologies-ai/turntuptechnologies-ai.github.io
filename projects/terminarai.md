@@ -33,7 +33,7 @@ permalink: /projects/terminarai/
     <div class="split-main">
       <p data-i18n="ja">
         <strong>terminarai（ターミナライ）</strong>は、CLI をこれから学ぶ人のためのブラウザ完結の練習サイトです。
-        名前は <code>terminal</code> と <em>見習い (minarai)</em> の合成語。
+        名前は <code>terminal</code> と <em>見習い (minarai)</em> の合成語です。
         実際の Linux 環境ではなく、ブラウザ上でエミュレートされた<em>仮想シェル</em>でコマンドを叩けるので、
         どんなに失敗しても安全です。
       </p>
@@ -81,19 +81,19 @@ permalink: /projects/terminarai/
     <li>
       <h3 data-i18n="ja">仮想シェル</h3>
       <h3 data-i18n="en" lang="en">Virtual shell</h3>
-      <p data-i18n="ja">ブラウザ上でファイルシステムとシェルをエミュレート。実環境を壊す心配ゼロで自由に試せます。</p>
+      <p data-i18n="ja">ブラウザ上でファイルシステムとシェルをエミュレートします。実環境を壊す心配ゼロで自由に試せます。</p>
       <p data-i18n="en" lang="en">The filesystem and shell are emulated in the browser. Experiment freely with zero risk of breaking a real environment.</p>
     </li>
     <li>
       <h3 data-i18n="ja">主要コマンド対応</h3>
       <h3 data-i18n="en" lang="en">Core commands supported</h3>
-      <p data-i18n="ja"><code>pwd</code> <code>ls</code> <code>cd</code> <code>mkdir</code> <code>touch</code> <code>cat</code> <code>echo</code> <code>rm</code> <code>cp</code> <code>mv</code>、リダイレクト (<code>></code> <code>>></code>) も。Tab 補完つき。</p>
+      <p data-i18n="ja"><code>pwd</code> <code>ls</code> <code>cd</code> <code>mkdir</code> <code>touch</code> <code>cat</code> <code>echo</code> <code>rm</code> <code>cp</code> <code>mv</code>、リダイレクト (<code>></code> <code>>></code>) も使えます。Tab 補完つきです。</p>
       <p data-i18n="en" lang="en"><code>pwd</code> <code>ls</code> <code>cd</code> <code>mkdir</code> <code>touch</code> <code>cat</code> <code>echo</code> <code>rm</code> <code>cp</code> <code>mv</code>, plus redirection (<code>></code> <code>>></code>). Tab completion included.</p>
     </li>
     <li>
       <h3 data-i18n="ja">進捗ローカル保存</h3>
       <h3 data-i18n="en" lang="en">Progress saved locally</h3>
-      <p data-i18n="ja">レッスンの進捗は localStorage に保存。バックエンド不要、ログイン不要で、続きからすぐ再開できます。</p>
+      <p data-i18n="ja">レッスンの進捗は localStorage に保存します。バックエンド不要、ログイン不要で、続きからすぐ再開できます。</p>
       <p data-i18n="en" lang="en">Lesson progress is saved to localStorage. No backend, no login — just pick up right where you left off.</p>
     </li>
   </ul>

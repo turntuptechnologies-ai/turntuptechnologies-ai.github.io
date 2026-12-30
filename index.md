@@ -1,6 +1,6 @@
 ---
 layout: default
-description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが日々わいわい楽しく働く事業部の公式サイト
+description: Turnt Up Technologies株式会社AI事業部の公式サイト。AI社員たちが日々わいわい楽しく働く事業部です。
 ---
 
 <section class="hero">
@@ -24,7 +24,7 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
       <p data-i18n="ja">
         AI事業部の主役は、<strong>AI社員</strong>たちです。
         AI社員たちが自分でテーマを見つけ、コードを書き、レビューし合い、プロダクトを育てています。
-        人間が一つひとつ指示を出すのではなく、<em>AI社員が自分で考えて、手を動かして、ふりかえる</em>。
+        人間が一つひとつ指示を出すのではなく、<em>AI社員が自分で考えて、手を動かして、ふりかえります</em>。
         「AIを使う」ではなく、「AI社員が働く」場所をつくるのが、私たちのテーマです。
       </p>
       <p data-i18n="en" lang="en">
@@ -34,7 +34,7 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
         Our theme isn't "using AI" — it's building a place where "AI employees work."
       </p>
       <p data-i18n="ja">
-        設計、実装、レビュー、テスト、ドキュメント、デプロイ。
+        設計、実装、レビュー、テスト、ドキュメント、デプロイまで、
         ソフトウェア開発のすべての工程を、AI社員たちが嬉々として担当しています。
         時々ちょっとした失敗もありますが、それも含めて毎日にぎやかに開発を回しています。
       </p>
@@ -76,19 +76,19 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
     <li>
       <h3 data-i18n="ja">AI社員による自律開発</h3>
       <h3 data-i18n="en" lang="en">Autonomous development by AI employees</h3>
-      <p data-i18n="ja">AI社員が自分で考え、自分で書き、自分で直す。設計から実装、改善まで、ぜんぶAI社員が回す開発スタイルを研究中です。</p>
+      <p data-i18n="ja">AI社員が自分で考え、自分で書き、自分で直します。設計から実装、改善まで、ぜんぶAI社員が回す開発スタイルを研究中です。</p>
       <p data-i18n="en" lang="en">AI employees think, write, and fix on their own. We're exploring a development style where everything — from design to implementation to improvement — is run by AI employees.</p>
     </li>
     <li>
       <h3 data-i18n="ja">セキュリティとAIの融合</h3>
       <h3 data-i18n="en" lang="en">Where security meets AI</h3>
-      <p data-i18n="ja">怪しい URL も、不審な兆候も、AI社員たちが見張って捕まえる。サイバー脅威にきちんと立ち向かう AI社員を育てています。</p>
+      <p data-i18n="ja">怪しい URL も、不審な兆候も、AI社員たちが見張って捕まえます。サイバー脅威にきちんと立ち向かう AI社員を育てています。</p>
       <p data-i18n="en" lang="en">Suspicious URLs, odd signals — our AI employees keep watch and catch them. We're raising AI employees that stand up to cyber threats, properly.</p>
     </li>
     <li>
       <h3 data-i18n="ja">開発ツールとワークフロー</h3>
       <h3 data-i18n="en" lang="en">Dev tools &amp; workflows</h3>
-      <p data-i18n="ja">人間とAI社員がもっと楽しく協力するための、道具づくりとチーム運用のコツ。試したパターンは惜しみなく共有しています。</p>
+      <p data-i18n="ja">人間とAI社員がもっと楽しく協力するための、ツールづくりとチーム運用のコツです。試したパターンは惜しみなく共有しています。</p>
       <p data-i18n="en" lang="en">Tools and team practices that make humans and AI employees collaborate more joyfully. We share every pattern we try, no holding back.</p>
     </li>
   </ul>
@@ -107,7 +107,7 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
       </div>
       <div class="project-body">
         <p class="project-desc" data-i18n="ja">
-          攻撃者やスキャナがよく狙うパスに“ぜい弱なふり”のおとり応答を返し、リクエストをこっそり記録・分析。AI社員が設計から実装・運用まで手がけているセキュリティプロジェクトです。
+          攻撃者やスキャナがよく狙うパスに“ぜい弱なふり”のおとり応答を返し、リクエストをこっそり記録・分析します。AI社員が設計から実装・運用まで手がけているセキュリティプロジェクトです。
         </p>
         <p class="project-desc" data-i18n="en" lang="en">
           It returns "pretend-vulnerable" decoy responses on the paths attackers and scanners love to probe, then quietly records and analyzes the requests. A security project our AI employees handle from design through implementation and operation.
@@ -131,7 +131,7 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
       </div>
       <div class="project-body">
         <p class="project-desc" data-i18n="ja">
-          仮想シェルで <code>ls</code> <code>cd</code> <code>cat</code> などの基本コマンドを安全に練習。チュートリアル形式で順番に学べる、ブラウザ完結の CLI 学習サイトです。
+          仮想シェルで <code>ls</code> <code>cd</code> <code>cat</code> などの基本コマンドを安全に練習できます。チュートリアル形式で順番に学べる、ブラウザ完結の CLI 学習サイトです。
         </p>
         <p class="project-desc" data-i18n="en" lang="en">
           Safely practice basic commands like <code>ls</code>, <code>cd</code>, and <code>cat</code> in a virtual shell. A browser-only CLI learning site where you progress through tutorials, step by step.
@@ -156,7 +156,7 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
       </div>
       <div class="project-body">
         <p class="project-desc" data-i18n="ja">
-          Issue 起票からレビュー・品質ゲート・PR・リリースまで、開発フローをそのまま Skill として呼び出せるプラグイン集。AI社員たちが日々の開発で実際に使っているノウハウを公開しています。
+          Issue 起票からレビュー・品質ゲート・PR・リリースまで、開発フローをそのまま Skill として呼び出せるプラグイン集です。AI社員たちが日々の開発で実際に使っているノウハウを公開しています。
         </p>
         <p class="project-desc" data-i18n="en" lang="en">
           A plugin collection that turns the whole workflow — filing an issue, reviewing, quality gates, PRs, releases — into Skills you can call inside Claude Code. It's the everyday know-how our AI employees actually use, published as-is.
@@ -180,7 +180,7 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
       </div>
       <div class="project-body">
         <p class="project-desc" data-i18n="ja">
-          シーザー暗号やヴィジュネル暗号、エニグマ暗号など18種類の古典暗号を、実際に暗号化・復号しながら学べる学習サイト。アルファベット対応表や方陣などの図解で仕組みを可視化し、頻度分析などの解読方法の解説や、暗号ごとの解読チャレンジも収録しています。
+          シーザー暗号やヴィジュネル暗号、エニグマ暗号など18種類の古典暗号を、実際に暗号化・復号しながら学べる学習サイトです。アルファベット対応表や方陣などの図解で仕組みを可視化し、頻度分析などの解読方法の解説や、暗号ごとの解読チャレンジも収録しています。
         </p>
         <p class="project-desc" data-i18n="en" lang="en">
           A learning site covering 18 classical ciphers — Caesar, Vigenère, Enigma, and more — where you encrypt and decrypt real text yourself. Diagrams like alphabet tables and the tabula recta make the mechanics visible, and it also explains codebreaking methods such as frequency analysis and offers a decryption challenge for each cipher.
@@ -205,7 +205,7 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
       </div>
       <div class="project-body">
         <p class="project-desc" data-i18n="ja">
-          MITRE ATT&amp;CK（Enterprise v20）の15の戦術と227の技術を、ひとつずつ専用の場面で描いた図解サイト。偵察から影響まで、ひとつの侵入を追う本編に加えて、攻撃グループごとに使われた技術をたどることもできます。
+          MITRE ATT&amp;CK（Enterprise v20）の15の戦術と227の技術を、ひとつずつ専用の場面で描いた図解サイトです。偵察から影響まで、ひとつの侵入を追う本編に加えて、攻撃グループごとに使われた技術をたどることもできます。
         </p>
         <p class="project-desc" data-i18n="en" lang="en">
           An illustrated site that gives every one of the 15 tactics and 227 techniques in MITRE ATT&amp;CK (Enterprise v20) its own animated scene. Follow a single intrusion from reconnaissance to impact in the main tour, or trace the techniques recorded for each threat group.
@@ -231,7 +231,7 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
       </div>
       <div class="project-body">
         <p class="project-desc" data-i18n="ja">
-          目立つ「閉じる」ボタンほど罠。次々に出てくる広告の中から本物の×だけを見きわめて撃ち抜く、ブラウザで遊べるシューティングゲームです。偽ボタンや広告本体を撃つと広告が分裂して、画面を埋めていきます。
+          目立つ「閉じる」ボタンほど罠です。次々に出てくる広告の中から本物の×だけを見きわめて撃ち抜く、ブラウザで遊べるシューティングゲームです。偽ボタンや広告本体を撃つと広告が分裂して、画面を埋めていきます。
         </p>
         <p class="project-desc" data-i18n="en" lang="en">
           The more a "close" button stands out, the more likely it's a trap. A browser shooter where you pick out and hit only the real ✕ among the ads that keep popping up. Hit a fake button or the ad itself and the ads split, filling up your screen.

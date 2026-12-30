@@ -42,7 +42,7 @@ permalink: /projects/strike-x/
         Ads keep popping up, and your job is to pick out and hit only the <em>real ✕</em>.
       </p>
       <p data-i18n="ja">
-        目立つ「閉じる」ボタンほど罠。偽ボタンや広告本体を撃つと広告サイトに飛ばされ、広告が分裂して画面を埋めていきます。
+        目立つ「閉じる」ボタンほど罠です。偽ボタンや広告本体を撃つと広告サイトに飛ばされ、広告が分裂して画面を埋めていきます。
         PC でもスマホでも遊べます。
       </p>
       <p data-i18n="en" lang="en">
@@ -73,13 +73,13 @@ permalink: /projects/strike-x/
     <li>
       <h3 data-i18n="ja">本物の×を撃ち抜く</h3>
       <h3 data-i18n="en" lang="en">Hit the real ✕</h3>
-      <p data-i18n="ja">本物の×に当てるとスコアが入り、続けて当てるほどコンボ倍率が上がります。×が出た瞬間に撃てば JUST STRIKE のボーナスも。</p>
+      <p data-i18n="ja">本物の×に当てるとスコアが入り、続けて当てるほどコンボ倍率が上がります。×が出た瞬間に撃てば JUST STRIKE のボーナスも入ります。</p>
       <p data-i18n="en" lang="en">Hitting a real ✕ scores points, and your combo multiplier climbs with each hit in a row. Shoot the instant a ✕ appears for a JUST STRIKE bonus.</p>
     </li>
     <li>
       <h3 data-i18n="ja">偽ボタンは罠</h3>
       <h3 data-i18n="en" lang="en">Fake buttons are traps</h3>
-      <p data-i18n="ja">偽ボタンや広告本体を撃つと減点でコンボも切れ、子広告が分裂。画面占有率が 100% になるとゲームオーバーです。</p>
+      <p data-i18n="ja">偽ボタンや広告本体を撃つと減点でコンボも切れ、子広告が分裂します。画面占有率が 100% になるとゲームオーバーです。</p>
       <p data-i18n="en" lang="en">Hit a fake button or the ad itself and you lose points and your combo, and child ads split off. When the screen is 100% covered, it's game over.</p>
     </li>
     <li>
@@ -91,7 +91,7 @@ permalink: /projects/strike-x/
     <li>
       <h3 data-i18n="ja">5ステージとボス戦</h3>
       <h3 data-i18n="en" lang="en">Five stages and boss fights</h3>
-      <p data-i18n="ja">ルート分岐ありの5ステージに、敵7種とボス5体。歯ごたえのある HARD モードや図鑑もあり、記録は localStorage に保存されます。</p>
+      <p data-i18n="ja">ルート分岐ありの5ステージに、敵7種とボス5体が登場します。歯ごたえのある HARD モードや図鑑もあり、記録は localStorage に保存されます。</p>
       <p data-i18n="en" lang="en">Five stages with branching routes, seven enemy types, and five bosses. There's a tougher HARD mode and an encyclopedia too, and your records are saved to localStorage.</p>
     </li>
   </ul>

@@ -73,25 +73,25 @@ permalink: /projects/skills/
     <li>
       <h3 data-i18n="ja">進行管理</h3>
       <h3 data-i18n="en" lang="en">Running the work</h3>
-      <p data-i18n="ja">Issue 起票、Agent Teams での進行、セッションの引き継ぎ、バグの根本原因調査までを Skill 化。</p>
+      <p data-i18n="ja">Issue 起票、Agent Teams での進行、セッションの引き継ぎ、バグの根本原因調査までを Skill 化しています。</p>
       <p data-i18n="en" lang="en">Filing issues, running Agent Teams, handing off a session, and root-causing bugs — all as Skills.</p>
     </li>
     <li>
       <h3 data-i18n="ja">立ち上げ・雛形</h3>
       <h3 data-i18n="en" lang="en">Bootstrapping</h3>
-      <p data-i18n="ja">共通規約での新規プロジェクト立ち上げと、Cloudflare Workers・React・Deno など各スタックの雛形づくり。</p>
+      <p data-i18n="ja">共通規約での新規プロジェクト立ち上げと、Cloudflare Workers・React・Deno など各スタックの雛形づくりに使えます。</p>
       <p data-i18n="en" lang="en">Spinning up a new project with shared conventions, plus scaffolds for Cloudflare Workers, React, Deno, and more.</p>
     </li>
     <li>
       <h3 data-i18n="ja">品質ゲート</h3>
       <h3 data-i18n="en" lang="en">Quality gates</h3>
-      <p data-i18n="ja">format/lint/typecheck/test の一括実行、ドキュメント乖離のチェック、レビュー指摘の敵対的検証。</p>
+      <p data-i18n="ja">format/lint/typecheck/test の一括実行、ドキュメント乖離のチェック、レビュー指摘の敵対的検証ができます。</p>
       <p data-i18n="en" lang="en">Running format/lint/typecheck/test together, catching doc drift, and adversarially verifying review findings.</p>
     </li>
     <li>
       <h3 data-i18n="ja">提出・保守・調査</h3>
       <h3 data-i18n="en" lang="en">Shipping, upkeep &amp; research</h3>
-      <p data-i18n="ja">PR 作成と CI の面倒見、依存更新とリリース、さらに文献調査や市場調査まで幅広くカバー。</p>
+      <p data-i18n="ja">PR 作成と CI の面倒見、依存更新とリリース、さらに文献調査や市場調査まで幅広くカバーしています。</p>
       <p data-i18n="en" lang="en">From opening PRs and babysitting CI, to dependency updates and releases, to literature and market research.</p>
     </li>
   </ul>

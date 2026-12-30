@@ -74,25 +74,25 @@ permalink: /projects/classical-cipher-playground/
     <li>
       <h3 data-i18n="ja">図解つきで暗号化・復号を体験</h3>
       <h3 data-i18n="en" lang="en">Encrypt &amp; decrypt, with diagrams</h3>
-      <p data-i18n="ja">各暗号のページで、実際に文章を暗号化・復号。アルファベット対応表、ヴィジュネル暗号の方陣、レールフェンス暗号のジグザグ図、エニグマ暗号のローター表示窓などで仕組みが見えます。</p>
+      <p data-i18n="ja">各暗号のページで、実際に文章を暗号化・復号できます。アルファベット対応表、ヴィジュネル暗号の方陣、レールフェンス暗号のジグザグ図、エニグマ暗号のローター表示窓などで仕組みが見えます。</p>
       <p data-i18n="en" lang="en">Encrypt and decrypt real text on each cipher's page. Alphabet tables, a tabula recta for Vigenère, zigzag diagrams for rail fence, and rotor windows for Enigma make the mechanics visible.</p>
     </li>
     <li>
       <h3 data-i18n="ja">18種類の暗号を収録</h3>
       <h3 data-i18n="en" lang="en">18 ciphers, across history</h3>
-      <p data-i18n="ja">古代から第二次世界大戦まで。アトバシュ暗号・スキュタレー暗号・シーザー暗号・上杉暗号・ヴィジュネル暗号・プレイフェア暗号・ADFGVX暗号・エニグマ暗号など、換字式も転置式もそろっています。</p>
+      <p data-i18n="ja">古代から第二次世界大戦までの暗号を集めています。アトバシュ暗号・スキュタレー暗号・シーザー暗号・上杉暗号・ヴィジュネル暗号・プレイフェア暗号・ADFGVX暗号・エニグマ暗号など、換字式も転置式もそろっています。</p>
       <p data-i18n="en" lang="en">From antiquity to WWII: Atbash, scytale, Caesar, Uesugi, Vigenère, Playfair, ADFGVX, Enigma, and more — both substitution and transposition ciphers.</p>
     </li>
     <li>
       <h3 data-i18n="ja">解読方法を学ぶ</h3>
       <h3 data-i18n="en" lang="en">Learn how to break them</h3>
-      <p data-i18n="ja">頻度分析・総当たり攻撃・カシスキー試験・アナグラム法・既知平文攻撃の5つの手法を、暗号文を貼って試せるツールつきで解説。</p>
+      <p data-i18n="ja">頻度分析・総当たり攻撃・カシスキー試験・アナグラム法・既知平文攻撃の5つの手法を、暗号文を貼って試せるツールつきで解説しています。</p>
       <p data-i18n="en" lang="en">Five methods — frequency analysis, brute force, Kasiski examination, anagramming, and known-plaintext attacks — each explained with a tool you can paste a ciphertext into.</p>
     </li>
     <li>
       <h3 data-i18n="ja">解読チャレンジ</h3>
       <h3 data-i18n="en" lang="en">Decryption challenges</h3>
-      <p data-i18n="ja">各暗号につき1問、ヒント付きの解読チャレンジも収録。クリア状況は localStorage に保存されます。</p>
+      <p data-i18n="ja">各暗号につき1問、ヒント付きの解読チャレンジも収録しています。クリア状況は localStorage に保存されます。</p>
       <p data-i18n="en" lang="en">One hint-guided decryption challenge per cipher. Your progress is saved to localStorage.</p>
     </li>
   </ul>

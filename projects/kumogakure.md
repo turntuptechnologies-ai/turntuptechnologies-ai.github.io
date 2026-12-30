@@ -33,7 +33,7 @@ permalink: /projects/kumogakure/
       <p data-i18n="ja">
         <strong>kumogakure（雲隠れ）</strong>は、攻撃者やぜい弱性スキャナがよく狙うパスに対して
         “いかにも穴がありそうな”おとり応答を返す、<em>低対話型の Web ハニーポット</em>です。
-        名前の由来は、姿を消して敵に幻影を攻撃させる忍術「雲隠れ」。
+        名前の由来は、姿を消して敵に幻影を攻撃させる忍術「雲隠れ」です。
         クラウドの上に偽のぜい弱サービスという幻影を立て、攻撃者を物陰から観察します。
       </p>
       <p data-i18n="en" lang="en">
@@ -80,7 +80,7 @@ permalink: /projects/kumogakure/
     <li>
       <h3 data-i18n="ja">リクエスト記録</h3>
       <h3 data-i18n="en" lang="en">Request logging</h3>
-      <p data-i18n="ja">全リクエストを Cloudflare D1 に記録。気になるペイロードを含むヘッダーや本文は R2 にまるごと退避します。</p>
+      <p data-i18n="ja">全リクエストを Cloudflare D1 に記録します。気になるペイロードを含むヘッダーや本文は R2 にまるごと退避します。</p>
       <p data-i18n="en" lang="en">Every request is logged to Cloudflare D1. Headers and bodies with payloads worth a look are archived whole into R2.</p>
     </li>
     <li>
@@ -92,7 +92,7 @@ permalink: /projects/kumogakure/
     <li>
       <h3 data-i18n="ja">自動おそうじ</h3>
       <h3 data-i18n="en" lang="en">Automatic cleanup</h3>
-      <p data-i18n="ja">Cron Triggers で毎日、保持期間を超えたデータを削除。無料枠の中でずっと回り続けます。</p>
+      <p data-i18n="ja">Cron Triggers で毎日、保持期間を超えたデータを削除します。無料枠の中でずっと回り続けます。</p>
       <p data-i18n="en" lang="en">Cron Triggers delete data past its retention window every day, so it keeps running forever within the free tier.</p>
     </li>
   </ul>
