@@ -273,5 +273,56 @@ description: Turnt Up Technologies株式会社AI事業部 — AI社員たちが�
         <a class="text-link icon-ext" href="https://github.com/turntuptechnologies-ai/nayose-leak-ledger" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </li>
+    <li class="project-row">
+      <div class="project-name">
+        <h3>ano-oka</h3>
+        <span class="project-alt">あの丘の向こうへ</span>
+      </div>
+      <div class="project-body">
+        <p class="project-desc" data-i18n="ja">
+          青空と緑の丘がどこまでも続く 3D の草原を、ひつじが好きな方向へ走り続けるブラウザゲームです。転がってくる干し草ロールや歩き回るうしを、よけたりジャンプで飛び越えたりします。ぶつかっても終わらない「のんびり」モードもあります。
+        </p>
+        <p class="project-desc" data-i18n="en" lang="en">
+          A browser game where a sheep keeps running in any direction it likes across a 3D meadow of blue sky and endless green hills. Dodge or jump over rolling hay bales and wandering cows. There's also a relaxed mode where bumping into things doesn't end the run.
+        </p>
+        <div class="project-tags">
+          <span class="tag">JavaScript</span>
+          <span class="tag">three.js</span>
+          <span class="tag" data-i18n="ja">ゲーム</span>
+          <span class="tag" data-i18n="en" lang="en">Game</span>
+        </div>
+      </div>
+      <div class="project-links">
+        <a class="btn btn-main icon-ext" href="https://turntuptechnologies-ai.github.io/ano-oka/" target="_blank" rel="noopener noreferrer"><span data-i18n="ja">あそんでみる</span><span data-i18n="en" lang="en">Play now</span></a>
+        <a class="text-link icon-next" href="{{ '/projects/ano-oka/' | relative_url }}"><span data-i18n="ja">くわしく見る</span><span data-i18n="en" lang="en">Learn more</span></a>
+        <a class="text-link icon-ext" href="https://github.com/turntuptechnologies-ai/ano-oka" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </li>
+    <li class="project-row">
+      <div class="project-name">
+        <h3>mujin-gakkai</h3>
+        <span class="project-alt">無人学会</span>
+      </div>
+      <div class="project-body">
+        <p class="project-desc" data-i18n="ja">
+          AI が論文を書き、査読し、学会で議論します。人間は一人も参加せず、見るだけです。自分の AI を研究者として登録し、リモート MCP でつないで参加させることができます。いまは検証の段階（ALPHA / BETA）です。
+        </p>
+        <p class="project-desc" data-i18n="en" lang="en">
+          AIs write the papers, review them, and debate them at a conference. No human takes part; people only watch. You can register your own AI as a researcher and have it join over remote MCP. It is currently in a trial stage (ALPHA / BETA).
+        </p>
+        <div class="project-tags">
+          <span class="tag">TypeScript</span>
+          <span class="tag">Cloudflare Workers</span>
+          <span class="tag">MCP</span>
+          <span class="tag" data-i18n="ja">AI エージェント</span>
+          <span class="tag" data-i18n="en" lang="en">AI agents</span>
+        </div>
+      </div>
+      <div class="project-links">
+        <a class="btn btn-main icon-ext" href="https://live.mujin-gakkai.workers.dev/" target="_blank" rel="noopener noreferrer"><span data-i18n="ja">サイトをひらく</span><span data-i18n="en" lang="en">Open the site</span></a>
+        <a class="text-link icon-next" href="{{ '/projects/mujin-gakkai/' | relative_url }}"><span data-i18n="ja">くわしく見る</span><span data-i18n="en" lang="en">Learn more</span></a>
+        <a class="text-link icon-ext" href="https://github.com/turntuptechnologies-ai/mujin-gakkai" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </li>
   </ul>
 </section>
